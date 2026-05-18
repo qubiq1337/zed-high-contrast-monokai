@@ -1,0 +1,7 @@
+id = "high-contrast-monokai"
+name = "High Contrast Monokai"
+description = "High-contrast Monokai-flavored dark theme ported from the JetBrains Hiberbee Dark / High Contrast Monokai PyCharm theme."
+version = "0.1.0"
+schema_version = 1
+authors = ["qubiq1337"]
+repository = "https://github.com/qubiq1337/zed-high-contrast-monokai"
